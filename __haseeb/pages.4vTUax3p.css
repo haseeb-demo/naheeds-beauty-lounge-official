@@ -1,0 +1,1 @@
+html{scroll-behavior:smooth}@media (prefers-reduced-motion:reduce){html{scroll-behavior:auto}}::-webkit-scrollbar{width:10px}::-webkit-scrollbar-track{background:#f4f4f5}::-webkit-scrollbar-thumb{background:#e4e4e7;border-radius:5px}::-webkit-scrollbar-thumb:hover{background:#d4d4d8}
